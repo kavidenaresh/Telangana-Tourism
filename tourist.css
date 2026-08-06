@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav1{
+    text-align: center;
+    font-weight: bold;
+    background-color: aquamarine;
+}
+
+.nav2{
+    display: flex;
+    width: 100vw;
+    height: 100px;
+    gap: 50px;
+    background-color:black;
+    padding-left: 30px;
+}
+.nav2 h2,a,select{
+    padding: 25px;
+    text-decoration: none;
+
+}
+.nav2 i{
+    font-size: 3em;
+    padding: 20px;
+    color: white;
+    margin-left: 40px;
+}
+.nav2 select{
+    background-color: black;
+    color:white;
+    border: 0px;
+    padding-top: 50px;
+}
+ .body img{
+    width: 100vw;
+    height: 850px;
+ }
+ .body h1{
+    /* margin-top: -1450px; */
+ }
+
+ .reviews{
+    width: 100vw;
+    height: 500px;
+    display: flex;
+    overflow: scroll;
+ }
+ .reviews div{
+    height: 350px;
+    width: 650px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 20px;
+    
+ }
+ .images{
+    display: flex;
+    overflow: scroll;
+    gap:20px;
+    padding: 30px;
+    scrollbar-width: none;
+    
+}
+.card{
+    height: 400px;
+    width: 400px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 15px;
+ }
+ .card img{
+    height: 395px;
+    width: 395px;
+    border-radius: 15px;
+    filter: grayscale(100%);
+ }
+ .card:hover img{
+    filter: grayscale(0%);
+ }
+.testimonial{
+    background: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 20px;
+}
+.testimonial img{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.review{
+    display: flex;
+    overflow: scroll;
+
+}
+.review div{
+    border: 2px;
+}
+

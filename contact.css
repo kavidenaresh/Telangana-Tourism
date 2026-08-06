@@ -1,0 +1,95 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:white;
+        }
+
+        .container{
+            width:100%;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:40px;
+        }
+
+        .contact-box{
+            width:900px;
+            background:#fff;
+            display:flex;
+            border-radius:15px;
+            overflow:hidden;
+        
+        }
+
+        .left{
+            width:40%;
+            background:green;
+            color:white;
+            padding:40px;
+        }
+
+        .left h2{
+            margin-bottom:20px;
+            font-size:30px;
+        }
+
+        .left p{
+            margin:18px;
+            line-height:25px;
+        }
+
+        .right{
+            width:60%;
+            padding:40px;
+        }
+
+        .right h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#0b6e4f;
+        }
+
+        .input-group{
+            margin-bottom:18px;
+        }
+
+        .input-group label{
+            margin-bottom:6px;
+            font-weight:bold;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        textarea{
+            resize:none;
+        }
+
+        .btn{
+            width:100%;
+            background:green;
+            color:white;
+            padding:14px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:18px;
+        }
+
+        .btn:hover{
+            background:rgb(6, 80, 56);
+        }
+
+       
